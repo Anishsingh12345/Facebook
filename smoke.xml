@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestSuite">
+  <test name="testpractice">
+  <groups>
+  <run>
+  <include name ="smoke"/>
+  </run>
+  </groups>
+  
+	<classes>
+     
+ <class name="automation.Baseclass"/>
+  <class name="automation.day1"/>
+
+ <class name="automation.day2"/>
+
+ <class name="automation.day3"/>
+
+       </classes>
+  </test> <!-- Test -->
+  
+  
+  
+  </suite> <!-- Suite -->
+
+  
+
