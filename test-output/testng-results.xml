@@ -2,28 +2,28 @@
 <testng-results ignored="1" total="8" passed="7" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-14T19:39:37 IST" name="TestSuite" finished-at="2025-09-14T19:39:37 IST" duration-ms="100">
+  <suite started-at="2025-09-17T13:20:53 IST" name="TestSuite" finished-at="2025-09-17T13:20:53 IST" duration-ms="85">
     <groups>
     </groups>
-    <test started-at="2025-09-14T19:39:37 IST" name="testpractice" finished-at="2025-09-14T19:39:37 IST" duration-ms="100">
+    <test started-at="2025-09-17T13:20:53 IST" name="testpractice" finished-at="2025-09-17T13:20:53 IST" duration-ms="85">
       <class name="automation.day3">
-        <test-method signature="testseven()[pri:3, instance:automation.day3@3e96bacf]" started-at="2025-09-14T19:39:37 IST" name="testseven" finished-at="2025-09-14T19:39:37 IST" duration-ms="7" status="PASS">
+        <test-method signature="testseven()[pri:3, instance:automation.day3@3e96bacf]" started-at="2025-09-17T13:20:53 IST" name="testseven" finished-at="2025-09-17T13:20:53 IST" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testseven -->
       </class> <!-- automation.day3 -->
       <class name="automation.day2">
-        <test-method signature="testfive()[pri:3, instance:automation.day2@3571b748]" started-at="2025-09-14T19:39:37 IST" name="testfive" finished-at="2025-09-14T19:39:37 IST" duration-ms="12" status="PASS">
+        <test-method signature="testfive()[pri:3, instance:automation.day2@3571b748]" started-at="2025-09-17T13:20:53 IST" name="testfive" finished-at="2025-09-17T13:20:53 IST" duration-ms="7" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testfive -->
-        <test-method signature="testsix()[pri:4, instance:automation.day2@3571b748]" started-at="2025-09-14T19:39:37 IST" name="testsix" finished-at="2025-09-14T19:39:37 IST" duration-ms="1" status="PASS">
+        <test-method signature="testsix()[pri:4, instance:automation.day2@3571b748]" started-at="2025-09-17T13:20:53 IST" name="testsix" finished-at="2025-09-17T13:20:53 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testsix -->
       </class> <!-- automation.day2 -->
       <class name="automation.day1">
-        <test-method is-config="true" signature="beforetest(java.lang.String)[pri:0, instance:automation.day1@fa36558]" started-at="2025-09-14T19:39:37 IST" name="beforetest" finished-at="2025-09-14T19:39:37 IST" duration-ms="12" status="PASS">
+        <test-method is-config="true" signature="beforetest(java.lang.String)[pri:0, instance:automation.day1@fa36558]" started-at="2025-09-17T13:20:53 IST" name="beforetest" finished-at="2025-09-17T13:20:53 IST" duration-ms="14" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -34,7 +34,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforetest -->
-        <test-method signature="testfourth(java.lang.String)[pri:2, instance:automation.day1@fa36558]" started-at="2025-09-14T19:39:37 IST" name="testfourth" data-provider="getData" finished-at="2025-09-14T19:39:37 IST" duration-ms="8" status="PASS">
+        <test-method signature="testfourth(java.lang.String)[pri:2, instance:automation.day1@fa36558]" started-at="2025-09-17T13:20:53 IST" name="testfourth" data-provider="getData" finished-at="2025-09-17T13:20:53 IST" duration-ms="6" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -45,7 +45,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testfourth -->
-        <test-method signature="testfourth(java.lang.String)[pri:2, instance:automation.day1@fa36558]" started-at="2025-09-14T19:39:37 IST" name="testfourth" data-provider="getData" finished-at="2025-09-14T19:39:37 IST" duration-ms="1" status="PASS">
+        <test-method signature="testfourth(java.lang.String)[pri:2, instance:automation.day1@fa36558]" started-at="2025-09-17T13:20:53 IST" name="testfourth" data-provider="getData" finished-at="2025-09-17T13:20:53 IST" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -56,7 +56,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testfourth -->
-        <test-method signature="testfourth(java.lang.String)[pri:2, instance:automation.day1@fa36558]" started-at="2025-09-14T19:39:37 IST" name="testfourth" data-provider="getData" finished-at="2025-09-14T19:39:37 IST" duration-ms="2" status="PASS">
+        <test-method signature="testfourth(java.lang.String)[pri:2, instance:automation.day1@fa36558]" started-at="2025-09-17T13:20:53 IST" name="testfourth" data-provider="getData" finished-at="2025-09-17T13:20:53 IST" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -67,11 +67,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testfourth -->
-        <test-method signature="testthird()[pri:1, instance:automation.day1@fa36558]" started-at="2025-09-14T19:39:37 IST" name="testthird" finished-at="2025-09-14T19:39:37 IST" depends-on-methods="automation.day1.testfourth" duration-ms="3" status="PASS">
+        <test-method signature="testthird()[pri:1, instance:automation.day1@fa36558]" started-at="2025-09-17T13:20:53 IST" name="testthird" finished-at="2025-09-17T13:20:53 IST" depends-on-methods="automation.day1.testfourth" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testthird -->
-        <test-method is-config="true" signature="aftertest()[pri:0, instance:automation.day1@fa36558]" started-at="2025-09-14T19:39:37 IST" name="aftertest" finished-at="2025-09-14T19:39:37 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:automation.day1@fa36558]" started-at="2025-09-17T13:20:53 IST" name="aftertest" finished-at="2025-09-17T13:20:53 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- aftertest -->
